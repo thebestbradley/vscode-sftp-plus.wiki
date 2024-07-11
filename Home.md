@@ -2,7 +2,7 @@
 # sftp+ Sync Extension for VS Code
 
 New maintained and updated version by [@thebestbradley](https://github.com/thebestbradley/) and [@zekeduncan](https://github.com/zekeduncan)<br>
-(Forked from the no longer maintained [Natizyskunk SFTP plugin](https://github.com/Natizyskunk/vscode-sftp.git))
+_Forked from [Natizyskunk SFTP plugin](https://github.com/Natizyskunk/vscode-sftp.git) This will enable us to add new features regularly and will contribute back to the main project. Natizyskun can then decide which features he would like to incorporate._
 
 <!-- - VS Code marketplace : https://marketplace.visualstudio.com/items?itemName=Natizyskunk.sftp <br>
 - VSIX release : https://github.com/Natizyskunk/vscode-sftp/releases/ -->
