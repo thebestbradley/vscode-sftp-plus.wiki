@@ -43,3 +43,68 @@ _Note：_ backslashes and other special characters must be escaped with a backsl
 6. Type `sftp` and you'll now see a number of other commands. You can also access many of the commands from the project's file explorer context menus.
 7. A good one to start with if you want to sync with a remote folder is `SFTP: Download Project`. This will download the directory shown in the `remotePath` setting in `sftp.json` to your local open directory.
 8. Done - you can now edit locally and after each save it will upload to sync your remote file with the local copy.
+
+## Advanced Configuration
+## Example configurations
+
+### Simple
+```json
+{
+  "host": "host",
+  "username": "username",
+  "remotePath": "/remote/workspace"
+}
+```
+
+### Profiles
+```json
+{
+  "username": "username",
+  "password": "password",
+  "remotePath": "/remote/workspace/a",
+  "watcher": {
+    "files": "dist/*.{js,css}",
+    "autoUpload": false,
+    "autoDelete": false
+  },
+  "profiles": {
+    "dev": {
+      "host": "dev-host",
+      "remotePath": "/dev",
+      "uploadOnSave": true
+    },
+    "prod": {
+      "host": "prod-host",
+      "remotePath": "/prod"
+    }
+  },
+  "defaultProfile": "dev"
+}
+```
+
+_Note：_ `context` and `watcher` are only available at root level.
+
+Use `SFTP: Set Profile` to switch profile.
+
+### Multiple Context
+The context must **not be same**.
+```json
+[
+  {
+    "name": "server1",
+    "context": "project/build",
+    "host": "host",
+    "username": "username",
+    "password": "password",
+    "remotePath": "/remote/project/build"
+  },
+  {
+    "name": "server2",
+    "context": "project/src",
+    "host": "host",
+    "username": "username",
+    "password": "password",
+    "remotePath": "/remote/project/src"
+  }
+]
+```
