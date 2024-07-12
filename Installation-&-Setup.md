@@ -1,5 +1,3 @@
-#Setup and Usage
-
 ## Method 1 (Manual Installation)
 1. Download the latest VSIX file from the [Releases](https://github.com/thebestbradley/vscode-sftp-plus/releases) page.
 2. Open Visual Studio Code.
