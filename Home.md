@@ -33,7 +33,7 @@ VSCode-SFTP enables you to add, edit or delete files within a local directory an
 - [FTP confriguration](https://github.com/Natizyskunk/vscode-sftp/wiki/FTP(s)-only-Configuration)
 - [Commands](https://github.com/Natizyskunk/vscode-sftp/wiki/Commands)
 
-## Example configurations
+## Original Wiki
 You can see the full list of configuration options [here](https://github.com/Natizyskunk/vscode-sftp/wiki/configuration).
 
 - [sftp sync extension for VS Code](#sftp-sync-extension-for-vs-code)
@@ -58,68 +58,6 @@ You can see the full list of configuration options [here](https://github.com/Nat
   - [Donation](#donation)
     - [Buy Me a Coffee](#buy-me-a-coffee)
     - [PayPal](#paypal)
-
-### Simple
-```json
-{
-  "host": "host",
-  "username": "username",
-  "remotePath": "/remote/workspace"
-}
-```
-
-### Profiles
-```json
-{
-  "username": "username",
-  "password": "password",
-  "remotePath": "/remote/workspace/a",
-  "watcher": {
-    "files": "dist/*.{js,css}",
-    "autoUpload": false,
-    "autoDelete": false
-  },
-  "profiles": {
-    "dev": {
-      "host": "dev-host",
-      "remotePath": "/dev",
-      "uploadOnSave": true
-    },
-    "prod": {
-      "host": "prod-host",
-      "remotePath": "/prod"
-    }
-  },
-  "defaultProfile": "dev"
-}
-```
-
-_Note：_ `context` and `watcher` are only available at root level.
-
-Use `SFTP: Set Profile` to switch profile.
-
-### Multiple Context
-The context must **not be same**.
-```json
-[
-  {
-    "name": "server1",
-    "context": "project/build",
-    "host": "host",
-    "username": "username",
-    "password": "password",
-    "remotePath": "/remote/project/build"
-  },
-  {
-    "name": "server2",
-    "context": "project/src",
-    "host": "host",
-    "username": "username",
-    "password": "password",
-    "remotePath": "/remote/project/src"
-  }
-]
-```
 
 _Note：_ `name` is required in this mode.
 
