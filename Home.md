@@ -25,24 +25,7 @@ VSCode-SFTP enables you to add, edit or delete files within a local directory an
 - [Debug](#debug)
 - [FAQ](#FAQ)
 
-## Installation
-
-### Method 1 (Recommended : Auto update)
-1. Select Extensions (Ctrl + Shift + X).
-2. Uninstall current sftp extension from @liximomo.
-3. Install new extension directly from VS Code Marketplace : https://marketplace.visualstudio.com/items?itemName=Natizyskunk.sftp.
-4. Voilà!
-
-### Method 2 (Manual update)
-To install just follow these steps from within VSCode:
-1. Select Extensions (Ctrl + Shift + X).
-2. Uninstall current sftp extension from @liximomo.
-3. Open "More Action" menu(ellipsis on the top) and click "Install from VSIX…".
-4. Locate VSIX file and select.
-5. Reload VSCode.
-6. Voilà!
-
-## Documentation
+## Original Repo Documentation
 - [Home](https://github.com/Natizyskunk/vscode-sftp/wiki)
 - [Settings](https://github.com/Natizyskunk/vscode-sftp/wiki/Setting)
 - [Common configuration](https://github.com/Natizyskunk/vscode-sftp/wiki/Common-Configuration)
@@ -50,7 +33,7 @@ To install just follow these steps from within VSCode:
 - [FTP confriguration](https://github.com/Natizyskunk/vscode-sftp/wiki/FTP(s)-only-Configuration)
 - [Commands](https://github.com/Natizyskunk/vscode-sftp/wiki/Commands)
 
-## Usage
+## Detailed Configuration 
 If the latest files are already on a remote server, you can start with an empty local folder,
 then download your project, and from that point sync.
 
