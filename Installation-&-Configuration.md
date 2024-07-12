@@ -13,7 +13,7 @@ We will add this extension to the VS Code Marketplace in the near future once we
 ***
 
 
-## Detailed Configuration
+## Configuration
 
 If the latest files are already on a remote server, you can start with an empty local folder, then download your project, and from that point sync.
 
