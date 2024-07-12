@@ -8,7 +8,10 @@
 
 ## Method 2 (VS Code Extension Marketplace Installation)
 We will add this extension to the VS Code Marketplace in the near future once we have a stable and feature-rich extension to do so.
-_
+
+
+***
+
 
 ## Detailed Configuration
 
